@@ -1,0 +1,73 @@
+.map-accordion {
+  &__map {
+    iframe {
+      width: 100%;
+    }
+  }
+}
+
+.map-text__map {
+  iframe {
+    width: 100%;
+    aspect-ratio: 4/3;
+  }
+}
+
+.accordion {
+  &__button {
+    cursor: pointer;
+    position: relative;
+    padding: 8px 0;
+    font-size: 14px;
+    font-weight: 600;
+
+    &::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      width: 20px;
+      height: 20px;
+      background-image: url('../svg/chevron-right.svg');
+      background-size: contain;
+      transition: all 0.3s;
+    }
+
+    &.active {
+      &:after {
+        transform: rotate(90deg);
+      }
+
+      &+.accordion__content {
+        padding-top: 16px;
+      }
+    }
+  }
+
+  &__content {
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.4s;
+
+    h5,
+    h6 {
+      font-weight: 600;
+      margin-bottom: 0.5em;
+    }
+
+    h5 {
+      color: var(--color-brand);
+    }
+
+    h6 {
+      color: var(--color-brand-accent);
+    }
+  }
+}
+
+.map-text {
+  &__content {
+    img {
+      display: inline-block;
+    }
+  }
+}

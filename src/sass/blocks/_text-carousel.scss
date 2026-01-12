@@ -1,0 +1,30 @@
+.text-carousel {
+  --swiper-pagination-bullet-inactive-color: var(--color-white);
+  --swiper-pagination-color: var(--color-white);
+  --swiper-pagination-bullet-inactive-opacity: 0.79;
+
+  &__images {
+    position: relative;
+  }
+
+  &__prev,
+  &__next {
+    background-image: url('../svg/chevron-right-white.svg');
+  }
+
+  &__pagination.swiper-pagination-bullets {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    width: auto;
+
+    .swiper-pagination-bullet {
+      border-radius: 5px;
+      transition: all 0.6s;
+
+      &.swiper-pagination-bullet-active {
+        width: 20px;
+      }
+    }
+  }
+}

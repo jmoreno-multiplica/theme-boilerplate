@@ -1,0 +1,35 @@
+.anchor-links {
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    li {
+      margin-bottom: 1em;
+      list-style-type: none;
+      margin-left: 0;
+      border-right: 1px solid var(--color-secondary-500);
+      padding-right: 1em;
+      line-height: 14px;
+      margin-right: 1em;
+
+      &:last-child {
+        border-right: none;
+        margin-right: 0;
+      }
+    }
+
+    // a {
+    //   color: var(--color-secondary-500);
+    // }
+  }
+}
+
+@media (max-width: 768px) {
+  .anchor-links {
+    ul {
+      column-count: 1;
+    }
+  }
+}

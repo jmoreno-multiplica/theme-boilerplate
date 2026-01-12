@@ -1,0 +1,128 @@
+.footer {
+  &__menu {
+    li {
+      list-style: none;
+      margin-left: 0;
+      margin-bottom: 1.25em;
+    }
+
+    a {
+      font-weight: 400;
+      text-decoration: underline;
+      color: var(--color-secondary);
+      font-size: 0.875rem;
+    }
+  }
+
+  &__social {
+    a {
+      display: block;
+      width: 40px;
+      height: 40px;
+      color: var(--color-white);
+      border-radius: 50%;
+      font-size: 0;
+      background-size: 20px 20px;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-color: var(--color-secondary-500);
+
+      &.facebook {
+        background-image: url('../svg/facebook.svg');
+      }
+
+      &.x {
+        background-image: url('../svg/x.svg');
+      }
+
+      &.youtube {
+        background-image: url('../svg/youtube.svg');
+      }
+
+      &.instagram {
+        background-image: url('../svg/instagram.svg');
+      }
+
+      &.linkedin {
+        background-image: url('../svg/linkedin.svg');
+      }
+    }
+  }
+
+  &__map {
+    h5 {
+      font-size: 12px;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 0.5em;
+    }
+
+    a {
+      color: var(--color-secondary);
+      text-decoration: underline;
+    }
+
+    iframe {
+      margin-top: 16px;
+      width: 100%;
+      aspect-ratio: 16/9;
+      max-width: 435px;
+      border-radius: 24px;
+      height: auto;
+    }
+  }
+
+  &__bottom {
+    a {
+      text-decoration: underline;
+      color: inherit;
+    }
+  }
+
+  &__contact {
+    p {
+      margin-bottom: 1.2em;
+      font-size: 0.875rem;
+
+      a {
+        color: inherit;
+        text-decoration: underline;
+      }
+    }
+  }
+
+  &__bottom-menu {
+    text-align: center;
+
+    .container {
+      max-width: 1084px !important;
+    }
+
+    p,
+    .menu-legal-menu-container,
+    ul {
+      display: inline;
+    }
+
+    li {
+      display: inline-block;
+      margin-left: 0;
+      color: inherit;
+      padding: 0 4px;
+      border-right: 1px solid;
+      line-height: 1;
+    }
+
+    a {
+      text-decoration: underline;
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .footer {
+    &__bottom-menu {
+      text-align: left;
+    }
+  }
+}

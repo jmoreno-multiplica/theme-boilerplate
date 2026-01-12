@@ -1,0 +1,27 @@
+.faq-item {
+  &.active {
+    .faq-answer {
+      display: block;
+    }
+
+    &.active {
+      .faq-question__plus {
+        display: none;
+      }
+
+      .faq-question__minus {
+        display: inline;
+      }
+    }
+  }
+}
+
+.faq-question {
+  &__minus {
+    display: none;
+  }
+}
+
+.faq-answer {
+  display: none;
+}

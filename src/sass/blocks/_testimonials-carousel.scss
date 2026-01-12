@@ -1,0 +1,32 @@
+.testimonials-carousel {
+  --swiper-theme-color: var(--color-secondary-dark);
+
+  &__next,
+  &__prev {
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    margin-top: -20px;
+  }
+
+  &__prev {
+    left: 16px;
+  }
+
+  &__next {
+    right: 16px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .testimonials-carousel {
+
+    &__next {
+      right: 0;
+    }
+
+    &__prev {
+      left: 0;
+    }
+  }
+}
